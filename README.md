@@ -1,2 +1,13 @@
-# calculator-project
-A simple command-line calculator in C for addition, subtraction, multiplication, and division.
+# Simple Calculator in C
+
+This project is a command-line calculator written in C.  
+It can perform:
+
+- Addition
+- Subtraction
+- Multiplication
+- Division
+
+## How to Use
+
+1. Compile the program:
